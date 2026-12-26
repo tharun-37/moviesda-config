@@ -1,10 +1,10 @@
 # Moviesda addon configuration
 
-Edit `config.json` and commit to `main`. Every install of the Moviesda / Nuvio addon picks up changes within ~30 seconds.
+Edit `config.json` and commit to `main`. Every install of the Moviesda / Nuvio addon picks up changes within ~1 minute.
 
 ```json
 {
-  "domain": "moviesda37.com",
+  "domain": "moviesda38.com",
   "dubbedDomain": "isaidubmovies.com",
   "latestYear": "2026",
   "latestUrl": "/moviesda-tamil-movies-2026/"
@@ -35,4 +35,4 @@ When IsaiDub changes domains, just set `dubbedDomain` to the new host (no protoc
 "dubbedDomain": "isaidubmovies.com"
 ```
 
-Commit to `main` â€” the addon refreshes its index and rewrites saved `isaidub:` links within ~30 seconds. Users do not need to reinstall.
+Commit to `main` â€” the addon refreshes its index and rewrites saved `isaidub:` links within ~1 minute. Users do not need to reinstall.
