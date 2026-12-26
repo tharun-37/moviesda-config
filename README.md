@@ -11,7 +11,7 @@ Edit `config.json` and commit to `main`. Every install of the Moviesda Stremio a
 
 ## Settings
 
-- **domain**: The Moviesda site domain (e.g., `moviesda37.com`)
+- **domain**: The Moviesda site domain (e.g., `moviesda38.com`)
 - **latestUrl**: The yearly archive page path for "Latest Movies" catalog (e.g., `/moviesda-tamil-movies-2026/`)
 
 ## Changing the yearly archive
